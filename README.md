@@ -1,6 +1,6 @@
-## **Concurseira Pobre**
+# Concurseira Pobre
 
-é um site gratuito com uma grande coleção de questões da banca **AVANÇA SP** para estudos para concursos.
+Site gratuito com uma grande coleção de questões da banca **AVANÇA SP** para estudos para concursos.
 Permite que o usuário acesse questões de provas anteriores da AVANÇA SP e praticar de forma descomplicada. 
 O objetivo é te ajudar a estudar de maneira eficiente e sem custos, para que você tenha mais chances de sucesso nas suas provas.
 
